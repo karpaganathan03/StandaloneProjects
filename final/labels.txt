@@ -1,0 +1,13 @@
+0 Basal Cell Carcinoma Level 1
+1 Basal Cell Carcinoma Level 2
+2 Basal Cell Carcinoma Level 3
+3 Actinic Keratosis Level 1
+4 Actinic Keratosis Level 2
+5 Actinic Keratosis Level 3
+6 Melanoma Level 1
+7 Melanoma Level 2
+8 Melanoma Level 3
+9 Squamous Cell Carcinoma Level 1
+10 Squamous Cell Carcinoma Level 2
+11 Squamous Cell Carcinoma Level 3
+12 No Skin Cancer Detected
